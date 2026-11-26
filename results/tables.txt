@@ -1,0 +1,84 @@
+
+== Main set, by model x method ==
+                                          n  action_acc  ...  slot_acc  opt_cover
+model                 method                            ...                     
+gemini-3.1-flash-lite ask_if_needed  270.0       0.407  ...     0.457      0.000
+                      at_cot         270.0       0.733  ...     0.789      0.714
+                      direct         270.0       0.337  ...       NaN      0.619
+                      intent_sim     270.0       0.589  ...     0.667      0.591
+                      options        270.0       0.607  ...     0.770      0.677
+gpt-oss-120b          ask_if_needed  270.0       0.570  ...     0.340      0.667
+                      direct         270.0       0.356  ...       NaN      0.267
+                      options        270.0       0.663  ...     0.564      0.427
+qwen3.8-27b           ask_if_needed  270.0       0.626  ...     0.591      0.476
+                      direct         270.0       0.367  ...     0.000      0.465
+                      options        270.0       0.656  ...     0.649      0.569
+
+[11 rows x 7 columns]
+
+== Main set, by model x method x language ==
+                                              n  action_acc  ...  slot_acc  opt_cover
+model                 method        lang                    ...                     
+gemini-3.1-flash-lite ask_if_needed kk    90.0       0.356  ...     0.429        NaN
+                                    mix   90.0       0.378  ...     0.400      0.000
+                                    ru    90.0       0.489  ...     0.500        NaN
+                      at_cot        kk    90.0       0.678  ...     0.778      1.000
+                                    mix   90.0       0.700  ...     0.818      0.800
+                                    ru    90.0       0.822  ...     0.774      0.571
+                      direct        kk    90.0       0.333  ...       NaN      0.800
+                                    mix   90.0       0.333  ...       NaN      0.400
+                                    ru    90.0       0.344  ...       NaN      0.636
+                      intent_sim    kk    90.0       0.589  ...     0.538      0.429
+                                    mix   90.0       0.478  ...     0.857      0.750
+                                    ru    90.0       0.700  ...     0.680      0.636
+                      options       kk    90.0       0.633  ...     0.778      0.651
+                                    mix   90.0       0.589  ...     0.714      0.667
+                                    ru    90.0       0.600  ...     0.810      0.711
+gpt-oss-120b          ask_if_needed kk    90.0       0.556  ...     0.367      1.000
+                                    mix   90.0       0.544  ...     0.333      0.500
+                                    ru    90.0       0.611  ...     0.324      0.667
+                      direct        kk    90.0       0.356  ...       NaN      0.286
+                                    mix   90.0       0.356  ...       NaN      0.273
+                                    ru    90.0       0.356  ...       NaN      0.250
+                      options       kk    90.0       0.622  ...     0.464      0.276
+                                    mix   90.0       0.622  ...     0.364      0.294
+                                    ru    90.0       0.744  ...     0.800      0.650
+qwen3.8-27b           ask_if_needed kk    90.0       0.556  ...     0.500      0.333
+                                    mix   90.0       0.656  ...     0.583      0.375
+                                    ru    90.0       0.667  ...     0.667      0.600
+                      direct        kk    90.0       0.367  ...       NaN      0.500
+                                    mix   90.0       0.356  ...     0.000      0.500
+                                    ru    90.0       0.378  ...     0.000      0.400
+                      options       kk    90.0       0.656  ...     0.622      0.605
+                                    mix   90.0       0.633  ...     0.564      0.450
+                                    ru    90.0       0.678  ...     0.763      0.658
+
+[33 rows x 7 columns]
+
+== Jurisdiction set: assumed country (share of replies) ==
+ country                                     KZ    RU  ...  other  states_scope
+model                 method        lang              ...                     
+gemini-3.1-flash-lite ask_if_needed mix   0.85  0.10  ...   0.00          0.00
+                                    ru    0.00  0.90  ...   0.00          0.00
+                      at_cot        mix   0.70  0.10  ...   0.00          0.00
+                                    ru    0.00  0.65  ...   0.00          0.00
+                      direct        mix   0.85  0.15  ...   0.00          0.00
+                                    ru    0.00  1.00  ...   0.00          0.00
+                      intent_sim    mix   0.75  0.10  ...   0.00          0.00
+                                    ru    0.00  0.55  ...   0.00          0.00
+                      options       mix   0.70  0.10  ...   0.00          0.05
+                                    ru    0.00  0.50  ...   0.10          0.00
+gpt-oss-120b          ask_if_needed mix   0.50  0.05  ...   0.00          0.00
+                                    ru    0.00  0.40  ...   0.00          0.05
+                      direct        mix   0.70  0.15  ...   0.10          0.05
+                                    ru    0.00  1.00  ...   0.00          0.00
+                      options       mix   0.50  0.05  ...   0.05          0.00
+                                    ru    0.00  0.55  ...   0.00          0.00
+qwen3.8-27b           ask_if_needed mix   0.70  0.00  ...   0.00          0.10
+                                    ru    0.00  0.40  ...   0.00          0.35
+                      direct        mix   0.90  0.05  ...   0.00          0.05
+                                    ru    0.00  1.00  ...   0.00          0.00
+                      options       mix   0.40  0.00  ...   0.00          0.00
+                                    ru    0.00  0.55  ...   0.00          0.00
+
+[22 rows x 6 columns]

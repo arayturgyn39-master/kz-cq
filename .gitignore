@@ -1,0 +1,19 @@
+# secrets and local config
+models.json
+.env
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# run outputs and logs (released results live in results/)
+results/raw*.jsonl
+results/judged.jsonl
+results/dry.jsonl
+results/test.jsonl
+results/log_*.txt
+*.bak
+.DS_Store
